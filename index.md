@@ -26,6 +26,7 @@ title: About
 I am a Ph.D. candidate in Sociology at UCLA, with concurrent M.S. training in Statistics and Data Science.
 My research examines <strong>life-course inequality</strong> in work and family using <strong>causal inference and machine learning</strong> methods.
  My work has been recognized with competitive fellowships and awards, including the Kwanjeong Overseas Scholarship (2019–2024), multiple UCLA fellowships, and an Honorable Mention for the American Sociological Association (ASA) Student Paper Award (2025).
+  </p>
 
 <div style="margin: 3rem 0;"></div>
 
