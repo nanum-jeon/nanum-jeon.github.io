@@ -18,15 +18,13 @@ title: About
   </div>
 </div>
 
-I am a Ph.D. candidate in Sociology at UCLA, with concurrent M.S. training in Statistics and Data Science. My research examines **life-course inequality in work and family**, using methods from **causal inference and machine learning**.
-
-My work has been supported by fellowships and recognized with an ASA Student Paper Award honorable mention.
+I am a Ph.D. candidate in Sociology at UCLA, with concurrent M.S. training in Statistics and Data Science. My research examines **life-course inequality in work and family**, using methods from **causal inference and machine learning**. My work has been supported by fellowships and recognized with an ASA Student Paper Award honorable mention.
 
 ## Recent Updates
 
 <div class="updates">
   <div class="update-item">
-    <span class="update-date">2026</span> &mdash;
+    <span class="update-date">2026 Feb</span> &mdash;
     New publication on causal machine learning in the <em>Cologne Journal of Sociology and Social Psychology</em> (KZfSS).
   </div>
   <div class="update-item">
@@ -39,11 +37,4 @@ My work has been supported by fellowships and recognized with an ASA Student Pap
   </div>
 </div>
 
-<details>
-<summary>Archive</summary>
-
-- **2025** &mdash; ASA conference organization and presentations.
-- **2025** &mdash; Visiting researcher at the Max Planck Institute.
-- **2025** &mdash; Methodology conference talks.
-
-</details>
+ 

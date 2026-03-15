@@ -6,7 +6,7 @@ permalink: /cv
 
 <h1 class="page-title">Curriculum Vitae</h1>
 
-You can download my full CV [here](/assets/pdf/cv.pdf) (last updated Feb 2025).
+You can download my full CV [here](/assets/pdf/CV_NJ_202603.pdf) (last updated March 2026).
 
 ## Education
 
