@@ -3,6 +3,7 @@
   --dark: #1a1a1a;
   --gray: #555;
   --light-gray: #f5f5f5;
+  --border: #e6e6e6;
   --max-width: 720px;
 }
 
@@ -19,7 +20,28 @@ body {
   font-size: 16px;
 }
 
-/* Navigation */
+/* ---- Links ---- */
+a {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+a:visited {
+  color: var(--blue);
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+/* ---- Navigation ---- */
 header {
   border-bottom: 1px solid #eee;
 }
@@ -52,14 +74,50 @@ nav {
   color: var(--blue);
 }
 
-/* Main Content */
+/* ---- Main Content ---- */
 main {
   max-width: var(--max-width);
   margin: 0 auto;
   padding: 2.5rem 1.5rem;
 }
 
-/* Profile Section */
+/* ---- Typography ---- */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--blue);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin: 0 0 1.5rem;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin: 1.5rem 0 1rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin: 1.5rem 0 1rem;
+}
+
+p {
+  margin: 0 0 1rem;
+  color: var(--dark);
+}
+
+ul, ol {
+  margin: 0 0 1rem 0;
+  padding-left: 1.2rem;
+}
+
+li {
+  margin: 0 0 0.4rem;
+}
+
+/* ---- Profile Section ---- */
 .profile {
   display: flex;
   gap: 2rem;
@@ -78,6 +136,7 @@ main {
 .profile-info h1 {
   font-size: 1.6rem;
   margin-bottom: 0.3rem;
+  color: var(--dark);
 }
 
 .profile-info .subtitle {
@@ -101,60 +160,43 @@ main {
   color: var(--blue);
 }
 
-/* Typography */
-h1, h2, h3 {
-  color: var(--dark);
-  margin-top: 1.8rem;
-  margin-bottom: 0.8rem;
+/* ---- Hero / Intro ---- */
+.nj-hero {
+  padding: 2rem 0;
 }
 
-h1 { font-size: 1.5rem; }
-h2 { font-size: 1.25rem; color: var(--blue); }
-h3 { font-size: 1.1rem; }
-
-p {
-  margin-bottom: 1rem;
-  color: var(--dark);
+.nj-container {
+  max-width: var(--max-width);
+  margin: 0 auto;
 }
 
-a {
-  color: var(--blue);
-  text-decoration: none;
+.nj-intro {
+  line-height: 1.7;
+  margin: 0 0 1.5rem;
 }
 
-a:hover {
-  text-decoration: underline;
-}
-
-ul, ol {
-  margin-bottom: 1rem;
-  padding-left: 1.5rem;
-}
-
-li {
-  margin-bottom: 0.4rem;
-}
-
-/* Updates Section */
+/* ---- Updates & Archive ---- */
 .updates {
   margin-top: 2rem;
 }
 
-.updates h2 {
-  margin-bottom: 0.5rem;
+.updates ul {
+  margin: 0.5rem 0 0 1.5rem;
 }
 
-.update-item {
-  padding: 0.5rem 0;
-  border-bottom: 1px solid #eee;
+.updates-section summary {
+  cursor: pointer;
+  list-style: none;
 }
 
-.update-date {
-  font-size: 0.85rem;
-  color: var(--gray);
+.updates-section summary::-webkit-details-marker {
+  display: none;
 }
 
-/* Details/Archive */
+.updates-section h3 {
+  margin: 0;
+}
+
 details {
   margin-top: 1rem;
 }
@@ -165,7 +207,7 @@ details summary {
   font-weight: 500;
 }
 
-/* CV and Teaching pages */
+/* ---- CV & Teaching Pages ---- */
 .page-title {
   font-size: 1.5rem;
   color: var(--dark);
@@ -174,7 +216,27 @@ details summary {
   border-bottom: 2px solid var(--blue);
 }
 
-/* Footer */
+/* ---- Card Grid (for future use) ---- */
+.nj-pillars {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  margin-top: 2rem;
+}
+
+.nj-card {
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: #fff;
+  text-align: center;
+}
+
+.nj-card p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---- Footer ---- */
 footer {
   border-top: 1px solid #eee;
   margin-top: 3rem;
@@ -189,7 +251,7 @@ footer {
   color: var(--gray);
 }
 
-/* Responsive */
+/* ---- Responsive ---- */
 @media (max-width: 600px) {
   .profile {
     flex-direction: column;
