@@ -13,7 +13,8 @@
       <a href="{{ '/' | relative_url }}" class="site-title">{{ site.title }}</a>
       <div class="nav-links">
         <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active"{% endif %}>About</a>
-        <a href="{{ '/cv' | relative_url }}"{% if page.url == '/cv' %} class="active"{% endif %}>CV</a>
+        <a href="{{ '/teaching' | relative_url }}"{% if page.url == '/teaching' %} class="active" aria-current="page"{% endif %}>Teaching</a>
+        <a href="{{ '/assets/pdf/cv.pdf' | relative_url }}">CV</a>
       </div>
     </nav>
   </header>
@@ -22,11 +23,5 @@
     {{ content }}
   </main>
 
-  <footer>
-    <div class="footer-content">
-      <p>Office of Population Research<br>
-      Princeton University</p>
-    </div>
-  </footer>
 </body>
 </html>

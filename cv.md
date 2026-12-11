@@ -6,6 +6,8 @@ permalink: /cv
 
 <h1 class="page-title">Curriculum Vitae</h1>
 
+[Open the full CV (PDF)]({{ '/assets/pdf/cv.pdf' | relative_url }})
+
 ## Academic Appointment
 
 - **Postdoctoral Research Associate in Sociology**, Office of Population Research, Princeton University (2026–present)
