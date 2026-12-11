@@ -6,28 +6,32 @@ permalink: /cv
 
 <h1 class="page-title">Curriculum Vitae</h1>
 
-You can download my full CV [here](/assets/pdf/CV_NJ_202603.pdf) (last updated March 2026).
+## Academic Appointment
+
+- **Postdoctoral Research Associate in Sociology**, Office of Population Research, Princeton University (2026–present)
 
 ## Education
 
-- **Ph.D. in Sociology**, University of California, Los Angeles *(in progress)*
-- **M.S. in Statistics and Data Science**, University of California, Los Angeles
-<!-- Add your prior degrees here -->
+- **Ph.D. in Sociology**, University of California, Los Angeles
+- **M.S. in Statistics**, University of California, Los Angeles
+- **M.P.P.**, University of Tokyo
+- **B.A. in Sociology**, Ewha Womans University
 
 ## Research Interests
 
-Life-course inequality, work and family, causal inference, machine learning
+Life-course inequality, education and work, family, causal inference, and computational social science.
 
 ## Publications
 
-<!-- Add your publications here, e.g.: -->
-<!-- - Jeon, N. (2026). "Title." *Journal Name*, Vol(Issue), pages. [Link](url) -->
+- Jeon, Nanum, and Jennie E. Brand. Forthcoming. “Heterogeneous Effects of Completing College on Reducing COVID-19 Job Loss by Race and Skin Color.” *Demography*.
+- Heuveline, Patrick, and Nanum Jeon. Forthcoming. “Estimating Multi-Annual Excess Deaths: A Formula and an Application to the Chronic U.S. Mortality Disadvantage, 1956–2023.” *Demographic Research*.
+- Jeon, Nanum, and Jennie E. Brand. 2026. “Causal Machine Learning: A Deductive-Inductive Framework for Sociological Research.” *Cologne Journal of Sociology and Social Psychology*.
+- Jeon, Nanum. 2023. “Swapping Gender Traditionalism: Christianity, Buddhism, and Gender Ideology in South Korea.” *Journal for the Scientific Study of Religion* 62(2), 336–358.
+- Lundberg, Ian, Jennie E. Brand, and Nanum Jeon. 2022. “Researcher Reasoning Meets Computational Capacity: Machine Learning for Social Science.” *Social Science Research* 108, 102807.
+- Quadlin, Natasha, Nanum Jeon, Long Doan, and Brian Powell. 2022. “Untangling Perceptions of Atypical Parents.” *Journal of Marriage and Family* 84(4), 1175–1195.
 
-## Awards & Fellowships
+## Selected Honors
 
-- ASA Student Paper Award, Honorable Mention
-<!-- Add more awards here -->
-
-## Presentations
-
-<!-- Add your conference presentations here -->
+- 2026 Outstanding Graduate Student Paper Award, ASA Mathematical Sociology Section
+- 2025 Rising Stars in Data Science Workshop, Stanford University
+- Kwanjeong Overseas Scholarship, Kwanjeong Educational Foundation
