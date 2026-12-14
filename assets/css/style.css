@@ -121,7 +121,7 @@ main > p, main > ul { max-width: 44rem; }
   .nav-links { column-gap: .9rem; }
   .profile { grid-template-columns: minmax(0, 1fr); }
   .profile-info, .profile-photo { grid-column: auto; grid-row: auto; }
-  .profile-photo { order: -1; justify-self: start; max-width: min(100%, 15rem); margin-top: 0; }
+  .profile-photo { order: -1; justify-self: center; max-width: min(100%, 15rem); margin-top: 0; }
   .teaching-title { font-size: clamp(1.5rem, 5.3vw, 1.85rem); line-height: 1.22; }
   .lessons { padding-left: 1.45rem; }
   .lessons li { padding-inline: .75rem; }
