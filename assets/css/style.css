@@ -124,7 +124,7 @@ main > p, main > ul { max-width: 44rem; }
   .profile-photo { order: 1; justify-self: start; max-width: min(100%, 15rem); margin-top: 0; }
   .link-buttons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .link-buttons a { min-width: 0; text-align: center; }
-  .teaching-title { font-size: clamp(1.3rem, 4.5vw, 1.65rem); line-height: 1.22; }
+  .teaching-title { font-size: clamp(1.5rem, 5.3vw, 1.85rem); line-height: 1.22; }
   .lessons { padding-left: 1.45rem; }
   .lessons li { padding-inline: .75rem; }
 }
