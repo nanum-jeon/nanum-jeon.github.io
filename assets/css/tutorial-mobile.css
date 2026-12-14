@@ -1,0 +1,24 @@
+@media (max-width: 640px) {
+  .main-container {
+    overflow-wrap: anywhere;
+  }
+
+  .main-container img,
+  .main-container svg {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .main-container pre,
+  .main-container .sourceCode,
+  .main-container table {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  .main-container table {
+    display: block;
+    width: max-content;
+    overflow-wrap: normal;
+  }
+}

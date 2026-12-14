@@ -115,7 +115,9 @@ main > p, main > ul { max-width: 44rem; }
 
 @media (max-width: 38rem) {
   nav, main { width: calc(100% - 2rem); }
-  .profile { grid-template-columns: 1fr; }
+  main { overflow-wrap: anywhere; }
+  .profile { grid-template-columns: minmax(0, 1fr); }
+  .link-buttons a { min-width: 0; max-width: 100%; text-align: center; }
   .profile-info, .profile-photo { grid-column: auto; grid-row: auto; }
   .profile-photo { order: 1; justify-self: start; max-width: 15rem; margin-top: 0; }
 }
