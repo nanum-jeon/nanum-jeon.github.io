@@ -6,7 +6,7 @@ permalink: /cv
 
 <h1 class="page-title">Curriculum Vitae</h1>
 
-[Open the full CV (PDF)]({{ '/assets/pdf/nanum-jeon-cv.pdf' | relative_url }}?v=20261216-cv-jeon)
+[Open the full CV (PDF)]({{ '/assets/pdf/nanum-jeon-cv.pdf' | relative_url }}?v=dbea3e0a7d)
 
 ## Academic Appointment
 
