@@ -6,7 +6,7 @@ permalink: /cv
 
 <h1 class="page-title">Curriculum Vitae</h1>
 
-[Open the full CV (PDF)]({{ '/assets/pdf/nanum-jeon-cv-december-2026.pdf' | relative_url }}?v=20261214-matched)
+[Open the full CV (PDF)]({{ '/assets/pdf/nanum-jeon-cv-december-2026.pdf' | relative_url }}?v=20261216-interests)
 
 ## Academic Appointment
 
@@ -21,7 +21,7 @@ permalink: /cv
 
 ## Research Interests
 
-Life-course inequality, education and work, family, causal inference, and computational social science.
+AI and society, education and labor markets, social stratification, computational social science, causal inference, and machine learning.
 
 ## Publications
 
